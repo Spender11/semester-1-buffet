@@ -1,0 +1,5 @@
+print("Happy Birthday to you!")
+print("Happy Birthday to you!")
+print("Happy Birthday dear youuuuuuu...")
+print("Happy Birthday to youuuuuu!!!")
+print("YAYAYAYAYYAYAY!")

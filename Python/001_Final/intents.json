@@ -1,0 +1,116 @@
+{
+    "intents":[
+        {
+            "tag": "greeting",
+            "patterns": ["hello", "hi", "yo", "salutations", "whats up", "sup", "good morning", "hola", "hey"],
+            "responses":["Hey man, wazzzz up!", "Sup dog...", "Hellooooooooooooo!", "Whats up gang", "Sup", "I mean I guess man...", "Talking to me...?", "Broski...howsssss it going", "Uh... no", "Who are you?", "Hello skibidi bop dop tung tung tung sahur get out!!!" ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["gotta go", "bye", "peace", "adios", "see you later", "goodbye","goodbye now", "gtg", "Ok bye", "see ya" ],
+            "responses": ["Whatever man", "Peace out", "Adios", "Konichiwa", "Chow", "Chou", "Goodbye", "GET OUT!!! ", "Later", "See ya", "K bye"]
+        },
+        {
+            "tag": "Cars",
+            "patterns": ["How do you buy a car?", "Car", "car", "get cars", "get car", "Where car", "Where dealership", "dealership"],
+            "responses": ["You can buy a car in the dealership.", "At the dealership in the River City Spawn.", "At River City or Springfield spawn points.", "Press M to see map and look for the word dealership, go there."]
+        },
+        {
+            "tag": "Jobs",
+            "patterns": ["Criminal", "criminal", "EM", "Firefighter", "firefigther", "Police", "Jobs", "jobs", "DOT", "Department of Transportation", "Sheriff", "Cops"],
+            "responses": ["Being a criminal is the fastest way to make money in the game if you are skilled at it, which makes about 50,000 and hour. Police is the second best, which makes about 30,000 and hour.", "Police and Sheriff are located in two different areas. Police are in River City, while Sherrifs are located in Springfield. Police tend to have a lot more action, because people do not visit springfield very often.", "Depart of Transportaion is a job that requires a little bit of thinking, but is fairly simple. You go around fixing lights, potholes, cars' tires, lightpoles, towing cars and more. You need a special car to tow cars, which can be obtained by doing tasks to get XP.", "Firefighters have two stations one in River City and one in Springfield. There are many firetrucks, firefighter gear types, and tools to use will working. You can put out fires and clear fallen trees. You can also get an EM car, which holds people that are hurt. You take hurt people to the hospital and park in the back, and then the person will automatically dissapear."]
+        },
+        {
+            "tag": "Sites",
+            "patterns": ["Basketball court", "Basketball", "Lake", "lake", "Fishing", "fishing", "fish", "rod", "dock", "Dock", "water", "Chop shop", "Chop Shop", "chop shop", "chop", "shop"],
+            "responses": ["There is a basketball court in River City, which most people dont know about. It has basketballs that you can grab and through by jumping.", "The basketball court is right next to the main parking garage in River City, and the main fishing dock is near the Highway by the lake. The Chop Shop is a place where you can sell cars that you have stolen and turn them in for money. Every time you sell a car you make between $5500-$9000 dollars. The Chop Shop is right next to the County Jail to the very east side of River City. It is right next to a mountain which grinders tend to hide from police.", "The fishing dock is totally rad, because when you fish you can sell the fish for a good price to that guy at the fishing stand. Do not play the game to much as your finger may get a repetive stress disorder. If you get a rainbow fish, which is really rare, you will the a new license plate for your cars. Go to the Mod Shop to redeem it.", "When fishing you can make money... each fish is between 100 dollars and 3300 dollars. This could be considered a good way to make profit, but it does require a lot of clicking and time."]
+        },
+        {   
+            "tag": "Trails",
+            "patterns": ["Trail", "trail", "trails", "Trails", "What are some offroad trails", "offroad", "offroading", "paths", "path", "Paths", "Dirt", "dirt"],
+            "responses": ["The are many trails such as, the Gun shop to housing suburb trail, the Riverside drive bridge trail to the farms, and police station trail to the jail and farms.", "There is a trail from the Sheriff station straight to the farms and gas station. To get to Highland park you have to take trails, which requires a semi offroad car.", "There are trails to the fishing docks, which are really short. Most trails are around the tool shop which lead to the farms, housing suburbs, and gas stations."]
+        
+        },
+        {
+            "tag": "Speed Limits",
+            "patterns": ["Speed Limits", "speed limits", "Speed Limit", "speed limit", "What are the speed limits?", "limit", "speed", "Speed limit signs"],
+            "responses": ["The main speed limits in River City and Springfield are roughly 40 to 50 mph. Longer street like the entries to highways are between 55 and 65 mph. The Highways are always 75 mph.", "The main speed limits in River City and Springfield are roughly 40 to 50 mph. The back street in River city with the china town is a 20 mile per hour speed limit.", "The main speed limits in River City and Springfield are roughly 40 to 50 mph. A safe speed to drive in ERLC is 45 mph as you will not be to likely to get pulled over. However, most people break the law and go about 70 mph on the streets.       "]
+        },
+        {
+            "tag": "AI Bot Locations", 
+            "patterns": ["bot", "Bot", "bots", "AI", "NPC", "npc", "ai", "Locations of bots", "location of NPCs"],
+            "responses": ["There are five NPCs in ERLC. Two, Annie and Ricky, are located in the dealership to buy your cars.", "There are five NPCs in ERLC. Eddie the Chop Shop man will buy your cars from you. He is located at the Chop Shop bulding next to the Jail.", "There are five NPCs in ERLC. Bayou Bill is a man at the fishing dock that will buy the fish you catch. There also is a bounty man in the criminal hideout in the High rock park. He will let you put bounties on people so that other people might target them."]
+        },
+        {
+            "tag": "Robbery Locations",
+            "patterns": ["Robbery", "Robberies", "Stealing", "steal", "ATM", "atm", "cash registers", "safes", "Bank robberies"],
+            "responses": ["You can rob ATMs, Cash Registers, Safes, and Banks. To rob these you will want to be in a mafia.", "You can rob ATMs, Cars, Cash Registers, Safes, and Banks. You need a gun, lockpick, and or RFID card.", "You can rob ATMs, Cars, Cash Registers, Safes, and Banks. They can make between 1,400 dollars and 9,000"]
+        },    
+        {    
+            "tag": "Bigfoot and frog locations",
+            "patterns": ["Bigfoot", "bigfoot", "The frog", "The Frog", "frog"],
+            "responses": ["The frog is rarely seen, and when it is seen it tends to be under the small fishing dock.", "Bigfoot can be seen in five locations. At the housing suburbs, tool store backyard, near the camping store, near the farms, and near the postal office.", "There bigfoots are statues that can be tricky to see as they blend in. Ask again..." ]
+        },
+        {
+            "tag": "Bunker and Hideout Locations",
+            "patterns": ["Bunker", "bunker", "Hideout", "hideout", "Bunker location", "Hideout location", "Is there a secret bunker?"],
+            "responses": ["The bunker is hard to see, but is located on the side of a small mountain next to the housings suburbs. It is not far from the camping store.", "The bunker has an inside, which you can hide in just like the criminal hideout.", "The hideout is located in High Rock Park and has lots of tunnels. Inside is a bounty man and a train track you can ride on."]
+        },
+        {
+            "tag": "Names of Areas",
+            "patterns": ["Location names", "Area names", "Zones", "Areas", "What are places names?", "Names of areas"],
+            "responses": ["There are eleven locations in ERLC, which are the Housing Suburbs, the Spring Lake, Springfield, Downtown River City, the Fountain, the City Park, the Industrial Park, the Trailer Park, the Farms, High Rock Park, and Park Campgrounds.", "All the locations names in ERLC are the Housing Suburbs, the Spring Lake, Springfield, Downtown River City, the Fountain, the City Park, the Industrial Park, the Trailer Park, the Farms, High Rock Park, and Park Campgrounds."]
+        },    
+        {
+            "tag": "Location Callouts",
+            "patterns": ["Location Callouts", "Names of places", "MDT places", "MDT", "Callouts", "Names of places to go for emergencies"],
+            "responses": ["There are 21 MDT callouts. Some of them are the Tunnel, the RC Bank, the Fire Department, the Civilian Spawn, and the Outdoor Store.", "There are 21 MDT callouts. Some of them are the RC Parking Garage, the Shopping Outlet, the Tool Store, the Hospital, the Housing Suburbs, and the Power Plant.", "There are 21 MDT callouts. Some of them are the Wooden Bridge, the Police Station, the Farms, the Landmark Bridge, the County Jail, and the DOT Building.", "There are 21 MDT callouts. Some of them are the Sheriff's office, Downtown Springfield, and High Rock Park."]
+        },
+        {
+            "tag": "Police Visible Location",
+            "patterns": ["Police location", "Visible", "visible", "visible locaiton", "Police visible location", "Police visibility location", "Where can you see police on the map without a scanner?"],
+            "responses": ["Police are visible with scanners that you can equp in the tool store.", "If you turn on the scanner you can see police within about a half mile.", "When police are at the chop shop anybody can see them."]
+        },
+        {
+            "tag": "Tool Store",
+            "patterns": ["Tools", "tools", "tool", "Tool", "Items", "items", "Item", "Tool Store", "tool store", "store"],
+            "responses": ["The Tool Store sells tools to civilians. These tools tend to be used for robberies or crimes.", "At the tool store there are hammers, knifes, spray cans, lockpicks, RFID cards (For ATMs, crowbars, scanners, drones, flashlights, and drills", "Most of these tools are used for combat or crimes. You can even use the hammer in the tool store to rob the cash registers by hitting them enough."]
+        },
+        {
+            "tag": "Unfamiliar Stores",
+            "patterns": ["Stores", "Weird places", "unknown places", "Unknown places", "secret places", "china town", "China town", "China Town"],
+            "responses": ["There are multiple unknown places, such as China Town, the criminal hideout in the mountains, and the bunker. China Town is Southwest from the River City spawn. The criminal Hideout is in High Rock Park near the base of a mountain. The bunker is between the camping store and the housing suburbs.", "China town is one of the many unknown areas. In Chinatown you can purchase dragon toys to wave around. Go try it yourself! They only cost about 150 dollars."]
+        },    
+        {
+            "tag": "Postal Code Locations",
+            "patterns": ["Postal Codes", "postal codes", "Postal Code", "postal code", "postal code locations", "postal code location", "mail locations", "code"],
+            "responses": ["I will tell you 3 locations of postal codes per answer... ask again for the others. The housing suburbs have postal codes in the 700s, tool store is in the 400s, and Downtown River City is the 200s.", "I will tell you 3 locations of postal codes per answer... ask again for the others. The Police station is in the 300s, the camping trailers are in the 500s, and the farms are the 600s.", "I will tell you 4 locations of postal codes per answer... ask again for the others. The Northwest mountains are the 800s, the 900 is the bridge, the Springfield City are the 1100s, and the High Rock Park are the 1200s."]
+        },    
+        {
+            "tag": "Streets",
+            "patterns": ["Streets", "streets", "Street", "street", "street names", "Street names" , "strt nms"],
+            "responses": ["There is only one answer for this question. All of the streets are Liberty Way, Southern Avenue, Main Street, Grand Avenue, Freedom Avenue, Park Street, Orchard Boulevard, Durham Road, Fairfax Road, Sandstone Road, Hillview Road, Arbor Lane, Riverside Drive, Industrial Road, Georgia Avenue, Cross Street, Madison Court, Cline Street, Valley Drive, Academy Place, Emerson Road, Franklin Court, Pineview Circle, Joyner Road, Colonial Drive, Gibson Avenue, Vine Street, Lee Street, Vine Street, Oak Valley Drive, Grand Street, Elm Street, Maple Street, Cedar Road, Terrace Drive, Cedar Street, Spring Creek Road, Lakeview Court, and Iron Road."]
+        },
+        {
+            "tag": "Stop Lights",
+            "patterns": ["Stop", "stop", "Lights", "lights", "light", "Light", "Stop Lights", "stop lights", "Stop Light", "stop light"],
+            "responses": ["There are nine stop lights in ERLC.", "There is one stop light in Sprinfield and eight stop lights in River City.", "The Stop lights are located in Downtown River City, where all the traffic is, and one in the middle of Downtown Springfield."]
+        }, 
+        {
+            "tag": "Gas and Charging Stations",
+            "patterns": ["Gas", "gas", "Gas station", "Gas stations", "gas station", "station", "Charging", "charging"],
+            "responses": ["There are three Gas Stations, which all have four gas tanks to fill up with.", "There are twelve electric vehicle charging stations that vary between 2 and 5 chargers at each station.", "Gas cars will not be permitted to purchase electric fuel and vice versa."]
+        },    
+        {    
+            "tag": "Weather",
+            "patterns": ["Weather", "Clouds", "clouds", "Rain", "rain", "weather", "storm", "lightning"],
+            "responses": ["The weather can vary day to day. Some days there will be snow, rain, lightning, clouds, or perfect weather.", "When there is snow in the game cars can slide and drive on the frozen lake (attempt at your own risk).", "The sky changes from night to day about every 24 mins. Every minute is about an hour in the game."]
+        },
+        {
+            "tag": "Guns",
+            "patterns": ["Gun", "gun", "Guns", "guns", "type of guns", "Gun store", "Gun Store", "Police", "police", "police guns", "Police guns" ],
+            "responses": ["Gun store has 15 guns, and there are 17 police guns", "ask again... there are more responses", "The gun store is in River City County near the Fire Station", "There are 32 total guns in erlc", "The police station has guns and is located east of River City", "There are shotguns, machine guns, snipers, semi automatics, and pistols", "There are some gamepass guns that a person can get by paying with robux on the game homepage", "Gamepass guns CAN do more damage, shoot faster, or have more bullets" ]
+        }
+        
+    ]    
+}
